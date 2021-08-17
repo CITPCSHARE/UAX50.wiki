@@ -6,9 +6,9 @@ Behaviors of current applications: InDesign rotates this character without using
 
 What is intended by this character: According to an editorial guideline book XXXX, this character is used as a delimiter
 
-Rationale: Since this character is used as a delimiter, the upright glyph is more appropriate than the rotated glyph.
-
 Proposal: We propose to revise UAX#50 by modifying the classification of this character from U to R or Tr.  
+
+Rationale: Since this character is used as a delimiter, the upright glyph is more appropriate than the rotated glyph.
 
 ## U+2702 Scissors
 
