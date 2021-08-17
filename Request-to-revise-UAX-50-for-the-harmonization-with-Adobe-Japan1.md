@@ -12,7 +12,7 @@ Proposal: We propose to modify the classification of this character from U to R 
 
 Rationale: Since this character is used as a delimiter, the upright glyph is more appropriate than the rotated glyph.
 
-## U+2702 Scissors
+## U+2702 SCISSORS
 
 Current status in UAX#50: This character is classified as U.
 
