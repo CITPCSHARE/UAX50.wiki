@@ -32,15 +32,19 @@ What is intended by this character: This character is a full-width version of th
 
 Behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provides the upright glyph with the exception of Firefox, which exception which rotates this character no matter which font is used.
 
-Proposal: We propose to revise UAX#50 by modifying the classification of this character from TR to U or Tu. 
+Proposal: We propose to revise UAX#50 by modifying the classification of this character from Tr to U or Tu. 
 
-Rationale: The current classification U makes sense, since U+FF1A FULLWIDTH COLON is also classified as U.  Meanwhile, the AJ1 template does not specify the vert feature.  Unfortunately, changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with U+FF1A FULLWIDTH COLON are trivial. 
+Rationale: The current classification Tr makes sense, since U+FF1A FULLWIDTH COLON is also classified as Tr.  Meanwhile, the AJ1 template does not specify the vert feature.  Unfortunately, changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with U+FF1A FULLWIDTH COLON are trivial. 
 
 
 ## U+3030 WAVY DASH
-Current application compatibility: InDesign upright. Browsers are mostly rotated. The exception is Chrome, which is upright regardless of font.
-→ Rotate regardless of font by changing UAX50 to Tr→R. Or leave it unvert and accept upright.
 
-For "characters for which proportional glyphs are desired", the rotation is done by the application, so the font does not need to support it.
+Current status in UAX#50: This character is classified as Tr.
 
-In the long term, characters for which proportional glyphs are desired will be shifted to proportional.
+What is intended by this character: ???
+
+Behaviors of current applications: InDesign provides the upright glyph. Most browsers provide the rotated glyph with the exception of Chrome, which provides the upright glyph no matter which font is used.
+
+Proposal: We propose to revise UAX#50 by modifying the classification of this character from Tr to R. 
+
+Rationale: ????
