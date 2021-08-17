@@ -1,4 +1,4 @@
-Some flowery words require here.
+Some flowery words here.
 
 ## U+2016 DOUBLE VERTICAL LINE
 
