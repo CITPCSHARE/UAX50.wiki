@@ -18,7 +18,7 @@ What is intended by this character: This character is similar to an emoji.
 
 Proposal: We propose to revise UAX#50 by modifying the classification of this character from U to R or Tr.  
 
-Rationale: UAX#50 classifies this character as U.  This makes sense, since other emojis are not rotated.  However, the AJ1 template assigns the vert feature for this glyph mapped from this character.  Unfortunately,  changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with other emoji characters are negligible. 
+Rationale: UAX#50 classifies this character as U.  This makes sense, since other emojis are not rotated.  Meanwhile, the AJ1 template specifies the vert feature for obtaining a rotate glyph.  Unfortunately, changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with other emoji characters are trivial. 
 
 ## U+FF1B FULLWIDTH SEMICOLON
 
