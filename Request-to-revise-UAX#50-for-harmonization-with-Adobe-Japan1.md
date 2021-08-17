@@ -1,17 +1,26 @@
+Some flowery words require here.
 
+## U+2016 DOUBLE VERTICAL LINE
 
-How to make minimal changes to UAX50 or minimal deviations from UAX50 so that no changes related to vert are needed and no response is required
+Behaviors of current applications: InDesign rotates this character without using the vert feature of OpenType.  Browsers exhibit different behaviors depending on the combination of a browser and font.
 
-## U+2016 twin columns, DOUBLE VERTICAL LINE 
-Current application compatibility: InDesign rotates without using vert. Browsers are complicated and disjointed by browser and font combinations
-→ Track rotation without font change (UAX50: U→R or Tr)
+What is intended by this character: According to an editorial guideline book XXXX, this character is used as a delimiter
+
+Rationale: Since this character is used as a delimiter, the upright glyph is more appropriate than the rotated glyph.
+
+Proposal: We propose to revise UAX#50 by modifying the classification of this character from U to R or Tr.  
 
 ## U+2702 Scissors
 
-Current application compatibility: InDesign rotates?　Complicated and disjointed by browser and font combination, but identical to U+2016 direction
-→ Track rotation without font change. Originally, upright was preferred, but now it is accepted as legacy (UAX50: U→R or Tr). Or, to allow for confusion due to the transition, remove the vert and make this character upright.
+Behaviors of current applications:  InDesign rotates this character.　Browsers exhibit different behaviors depending on the combination of a browser and font, but the character orientation appears to be always identical to that of U+2016
 
-## U+FF1B Full-width semicolon, FULLWIDTH SEMICOLON
+What is intended by this character: This character is similar to an emoji.  
+
+Proposal: We propose to revise UAX#50 by modifying the classification of this character from U to R or Tr.  
+
+Rationale: UAX#50 classifies this character as U.  This makes sense, since other emojis are not rotated.  However, the AJ1 template assigns the vert feature for this glyph mapped from this character.  Unfortunately,  changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with other emoji characters are negligible. 
+
+## U+FF1B FULLWIDTH SEMICOLON
 
 Current application compatibility: InDesign upright. Most browsers are upright, with the exception of Firefox. The exception is Firefox, which rotates regardless of the font.
 → Still without vert. Accept upright (UAX50: Tr→U or Tu)
