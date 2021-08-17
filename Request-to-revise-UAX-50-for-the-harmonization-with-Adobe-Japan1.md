@@ -4,7 +4,7 @@ Some flowery words here.
 
 Current status in UAX#50: This character is classified as U.
 
-What is intended by this character: According to an editorial guideline book XXXX, this character is used as a delimiter.
+What is intended by this character: According to a dictionary entitled "[Usage Dictionary of punctuation, symbols and signs](https://www.shogakukan.co.jp/books/09504176)" (in Japanese), this character is used as a delimiter.
 
 Behaviors of current applications: InDesign rotates this character without using the vert feature of OpenType.  Browsers exhibit different behaviors depending on the combination of a browser and font.
 
@@ -22,7 +22,7 @@ Behaviors of current applications:  InDesign rotates this character.　Browsers 
 
 Proposal: We propose to modify the classification of this character from U to R or Tr.  
 
-Rationale: The current classification U makes sense, since other emojis are not rotated.  Meanwhile, the AJ1 template specifies the vert feature for obtaining a rotate glyph.  Unfortunately, changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with other emoji characters are trivial. 
+Rationale: The current classification U makes sense, since other emoji characters are not rotated.  Meanwhile, the AJ1 template specifies the vert feature for obtaining a rotated glyph.  Unfortunately, changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with other emoji characters are insignificant. 
 
 ## U+FF1B FULLWIDTH SEMICOLON
 
@@ -34,7 +34,7 @@ Behaviors of current applications: InDesign uses the upright glyph.  Most browse
 
 Proposal: We propose to modify the classification of this character from Tr to U or Tu. 
 
-Rationale: The current classification Tr makes sense, since U+FF1A FULLWIDTH COLON is also classified as Tr.  Meanwhile, the AJ1 template does not specify the vert feature.  Unfortunately, changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with U+FF1A FULLWIDTH COLON are trivial. 
+Rationale: The current classification Tr makes sense, since U+FF1A FULLWIDTH COLON is also classified as Tr.  Meanwhile, the AJ1 template does not specify the vert feature.  Unfortunately, changing the AJ1 template and modifying existing fonts causes too many interoperability problems while advantages of consistency with U+FF1A FULLWIDTH COLON are insignificant. 
 
 
 ## U+3030 WAVY DASH
