@@ -2,6 +2,8 @@ Some flowery words here.
 
 ## U+2016 DOUBLE VERTICAL LINE
 
+Current status in UAX#50: This character is classified as U.
+
 Behaviors of current applications: InDesign rotates this character without using the vert feature of OpenType.  Browsers exhibit different behaviors depending on the combination of a browser and font.
 
 What is intended by this character: According to an editorial guideline book XXXX, this character is used as a delimiter
@@ -11,6 +13,8 @@ Proposal: We propose to revise UAX#50 by modifying the classification of this ch
 Rationale: Since this character is used as a delimiter, the upright glyph is more appropriate than the rotated glyph.
 
 ## U+2702 Scissors
+
+Current status in UAX#50: This character is classified as U.
 
 Behaviors of current applications:  InDesign rotates this character.　Browsers exhibit different behaviors depending on the combination of a browser and font, but the character orientation appears to be always identical to that of U+2016
 
