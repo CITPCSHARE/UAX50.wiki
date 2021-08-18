@@ -1,10 +1,10 @@
-UAX50 plays a key role in the interoperability of vertically written documents (most notably EPUB publications).  CITPC is grateful to the Unicode Consortium for the timely development of UAX 50 and its ongoing maintenance.
+UAX 50 plays a key role in the interoperability of vertically written documents (most notably EPUB novels).  CITPC is grateful to the Unicode Consortium for the timely development of UAX 50 and its ongoing maintenance.
 
-However, there are some inconsistencies between UAX50 and the Adobe Japan1 character collection (as defined in a GitHub repository available at [https://github.com/adobe-type-tools/Adobe-Japan1](https://github.com/adobe-type-tools/Adobe-Japan1)).  Since many important fonts in Japan are based on the Adobe Japan1 character collection, these inconsistencies should not be underestimated.
+However, there are some inconsistencies between UAX 50 and the Adobe Japan1 character collection (as defined in a GitHub repository available at [https://github.com/adobe-type-tools/Adobe-Japan1](https://github.com/adobe-type-tools/Adobe-Japan1)).  Since many important fonts in Japan are based on the Adobe Japan1 character collection, these inconsistencies should not be underestimated.
 
 Although the technical content of UAX 50 has been fairly stable since 2015, neither the Adobe Japan1 character collection nor existing AJ1 fonts have been modified according to UAX 50. Moreover, no font vendors in CITPC plan such modification for two reasons. First, such modifications without changing font names will cause serious interoperability problems to existing documents and applications. Second, new fonts with different names will cause migration troubles such as installation burden and mismatch of new applications and old fonts.
 
-CITPC would like to request the Unicode Consortium to revisit the categorization of four characters in UAX 50. Although the current categorization is sensible, its practical advantages are not significant enough for justifying the cost, as we see it. If these changes are accepted, existing Japanese AJ1 fonts will become compliant with UAX50. 
+CITPC would like to request the Unicode Consortium to revisit the categorization of four characters in UAX 50. Although the current categorization is sensible, its practical advantages are not significant enough for justifying its cost, as we see it. If these changes are accepted, existing Japanese AJ1 fonts will become compliant with UAX50. 
 
 
 ## U+2016 DOUBLE VERTICAL LINE
