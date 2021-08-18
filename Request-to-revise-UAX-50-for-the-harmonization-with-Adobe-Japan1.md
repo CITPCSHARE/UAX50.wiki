@@ -1,4 +1,6 @@
-UAX50 is important for vertical writing.  Thank you, UTC.
+UAX50 plays a key role in the interoperability of vertically written documents (most notably EPUB publications).  CITPC is grateful to the Unicode Consortium for the timely development of UAX 50 and its ongoing maintenance.
+
+is important for vertical writing.  Thank you, UTC.
 
 But there are some inconsistencies between UAX50 and the AJ1 font template.
 
