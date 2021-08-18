@@ -30,7 +30,7 @@ Current status in UAX#50: This character is classified as Tr.
 
 What is intended by this character: This character is a full-width version of the semicolon character.  Note that U+FF1A FULLWIDTH COLON is classified as 
 
-Behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provides the upright glyph with the exception of Firefox, which exception which rotates this character no matter which font is used.
+Behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provides the upright glyph with the exception of Firefox, which  rotates this character no matter which font is used.
 
 Proposal: We propose to modify the classification of this character from Tr to U or Tu. 
 
