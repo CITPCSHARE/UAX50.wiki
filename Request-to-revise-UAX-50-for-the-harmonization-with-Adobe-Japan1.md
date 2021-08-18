@@ -1,8 +1,6 @@
 UAX50 plays a key role in the interoperability of vertically written documents (most notably EPUB publications).  CITPC is grateful to the Unicode Consortium for the timely development of UAX 50 and its ongoing maintenance.
 
-is important for vertical writing.  Thank you, UTC.
-
-But there are some inconsistencies between UAX50 and the AJ1 font template.
+However, there are some inconsistencies between UAX50 and the Adobe Japan1 character collection (as defined in [a GitHub repository](https://github.com/adobe-type-tools/Adobe-Japan1)).
 
 Although the technical content of UAX 50 has been fairly stable since 2015, neither the AJ1 font template nor existing AJ1 fonts have been modified according to UAX 50. Moreover, no font vendors in CITPC plan such modification for two reasons. First, such modifications without changing font names will cause serious interoperability problems to existing documents and applications. Second, new fonts with different names will cause migration troubles such as installation burden and mismatch of new applications and old fonts.
 
