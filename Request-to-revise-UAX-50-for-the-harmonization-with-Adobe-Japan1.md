@@ -4,6 +4,8 @@ Some flowery words here.
 
 Current status in UAX#50: This character is classified as U.
 
+Current status in the ATJ1 template: 
+
 What is intended by this character: According to a dictionary entitled "[Usage Dictionary of punctuation, symbols and signs](https://www.shogakukan.co.jp/books/09504176)" (in Japanese), this character is used as a delimiter.
 
 Behaviors of current applications: InDesign rotates this character without using the vert feature of OpenType.  Browsers exhibit different behaviors depending on the combination of a browser and font.
@@ -15,6 +17,8 @@ Rationale: Since this character is used as a delimiter, the upright glyph is mor
 ## U+2702 SCISSORS
 
 Current status in UAX#50: This character is classified as U.
+
+Current status in the ATJ1 template: 
 
 What is intended by this character: This character is a pictogram, and is thus similar to emoji characters.  
 
@@ -28,6 +32,8 @@ Rationale: The current classification U makes sense, since other emoji character
 
 Current status in UAX#50: This character is classified as Tr.
 
+Current status in the ATJ1 template: 
+
 What is intended by this character: This character is a full-width version of the semicolon character.  Note that U+FF1A FULLWIDTH COLON is classified as 
 
 Behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provides the upright glyph with the exception of Firefox, which  rotates this character no matter which font is used.
@@ -40,6 +46,8 @@ Rationale: The current classification Tr makes sense, since U+FF1A FULLWIDTH COL
 ## U+3030 WAVY DASH
 
 Current status in UAX#50: This character is classified as Tr.
+
+Current status in the ATJ1 template: 
 
 What is intended by this character: ???
 
