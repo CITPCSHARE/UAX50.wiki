@@ -34,7 +34,7 @@ Current status in UAX#50: This character is classified as Tr.
 
 Current status in the AJ1 template: cmapped to 640, which is not mapped by 'vert' 
 
-What is intended by this character: This character is a full-width version of the semicolon character.  Note that U+FF1A FULLWIDTH COLON is classified as 
+What is intended by this character: This character is a full-width version of the semicolon character.  Note that U+FF1A FULLWIDTH COLON is classified as　Tr. 
 
 Behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provides the upright glyph with the exception of Firefox, which  rotates this character no matter which font is used.
 
