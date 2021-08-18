@@ -4,7 +4,7 @@ Some flowery words here.
 
 Current status in UAX#50: This character is classified as U.
 
-Current status in the AJ1 template: cmapped to 666, which is mapped to 7895(rotated glyph) by 'vert'.
+Current status in the AJ1 template: cmapped to 666, which is mapped to 7895 (rotated glyph) by 'vert'.
 
 What is intended by this character: According to a dictionary entitled "[Usage Dictionary of punctuation, symbols and signs](https://www.shogakukan.co.jp/books/09504176)" (in Japanese), this character is used as a delimiter.
 
