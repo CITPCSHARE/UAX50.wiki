@@ -4,7 +4,7 @@ Some flowery words here.
 
 Current status in UAX#50: This character is classified as U.
 
-Current status in the ATJ1 template: 
+Current status in the ATJ1 template: cmapped to 666, which is mapped to 7895(rotated glyph) by 'vert'.
 
 What is intended by this character: According to a dictionary entitled "[Usage Dictionary of punctuation, symbols and signs](https://www.shogakukan.co.jp/books/09504176)" (in Japanese), this character is used as a delimiter.
 
@@ -18,7 +18,7 @@ Rationale: Since this character is used as a delimiter, the upright glyph is mor
 
 Current status in UAX#50: This character is classified as U.
 
-Current status in the ATJ1 template: 
+Current status in the ATJ1 template: cmapped to 12176, which is mapped to  12178 (rotated glyph) by 'vert'.
 
 What is intended by this character: This character is a pictogram, and is thus similar to emoji characters.  
 
@@ -32,7 +32,7 @@ Rationale: The current classification U makes sense, since other emoji character
 
 Current status in UAX#50: This character is classified as Tr.
 
-Current status in the ATJ1 template: 
+Current status in the AJ1 template: cmapped to 640, which is not mapped by 'vert' 
 
 What is intended by this character: This character is a full-width version of the semicolon character.  Note that U+FF1A FULLWIDTH COLON is classified as 
 
@@ -47,7 +47,7 @@ Rationale: The current classification Tr makes sense, since U+FF1A FULLWIDTH COL
 
 Current status in UAX#50: This character is classified as Tr.
 
-Current status in the ATJ1 template: 
+Current status in the ATJ1 template: cmapped to 12218, which is not mapped by 'vert' 
 
 What is intended by this character: ???
 
