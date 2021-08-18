@@ -2,7 +2,7 @@ UAX50 is important for vertical writing.  Thank you, UTC.
 
 But there are some inconsistencies between UAX50 and the AJ1 font template.
 
-Although the technical content of UAX 50 has been fairly stable since 2015, neither the AJ1 font template nor existing fonts have been modified according to UAX 50. Moreover, no font vendors in CITPC plan such modification for two reasons. First, such modifications without changing font names will cause serious interoperability problems to existing documents and applications. Second, new fonts with different names will cause migration troubles such as installation burden and mismatch of new applications and old fonts.
+Although the technical content of UAX 50 has been fairly stable since 2015, neither the AJ1 font template nor existing AJ1 fonts have been modified according to UAX 50. Moreover, no font vendors in CITPC plan such modification for two reasons. First, such modifications without changing font names will cause serious interoperability problems to existing documents and applications. Second, new fonts with different names will cause migration troubles such as installation burden and mismatch of new applications and old fonts.
 
 CITPC would like to request the Unicode Consortium to revisit the categorization of four characters in UAX 50. Although the current categorization is sensible, its practical advantages are not significant enough for justifying the cost, as we see it. If these changes are accepted, existing Japanese AJ1 fonts will become compliant with UAX50. 
 
@@ -35,7 +35,7 @@ Current status in UAX#50: This character is classified as Tr.
 
 Current status in the AJ1 template: cmapped to 640, which is not mapped by 'vert' 
 
-Vertical-writing behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provides the upright glyph with the exception of Firefox, which  rotates this character no matter which font is used.
+Vertical-writing behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provide the upright glyph with the exception of Firefox, which rotates this character no matter which font is used.
 
 Proposal: We propose to modify the classification of this character from Tr to U or Tu. 
 
