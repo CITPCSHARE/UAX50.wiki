@@ -11,11 +11,11 @@ CITPC would like to request the Unicode Consortium to revisit the categorization
 
 Current status in UAX#50: This character is classified as U.
 
-Current status in the Adobe Japan1 character collection: cmapped to 666, which is mapped to 7895 (rotated glyph) by 'vert'.
+Current status in the Adobe Japan1 character collection: cmapped to 666 (glyph for horizontal writing), which is mapped to 7895 (rotated glyph) by 'vert'.
 
 Vertical-writing behaviors of current applications: InDesign rotates this character without using the vert feature of OpenType.  Browsers exhibit different behaviors depending on the combination of a browser and font.
 
-Proposal: We propose to modify the classification of this character from U to R or Tr.  
+Proposal: We propose to modify the classification of this character from U to R.  
 
 
 ## U+2702 SCISSORS
@@ -37,7 +37,7 @@ Current status in the Adobe Japan1 character collection: cmapped to 640, which i
 
 Vertical-writing behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provide the upright glyph with the exception of Firefox, which rotates this character no matter which font is used.
 
-Proposal: We propose to modify the classification of this character from Tr to U or Tu. 
+Proposal: We propose to modify the classification of this character from Tr to Tu. 
 
 ## U+3030 WAVY DASH
 
