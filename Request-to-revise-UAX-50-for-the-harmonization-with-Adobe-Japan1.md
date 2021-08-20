@@ -11,7 +11,7 @@ CITPC would like to request the Unicode Consortium to revisit the categorization
 
 Current status in UAX#50: This character is classified as U.
 
-Current status in the Adobe Japan1 character collection: cmapped to 666 (glyph for horizontal writing), which is converted to 7895 (rotated glyph) by 'vert'.
+Current status in the Adobe Japan1 character collection: cmapped to 666 (glyph for horizontal writing), which is substituted to 7895 (rotated glyph) by 'vert'.
 
 Vertical-writing behaviors of current applications: InDesign rotates this character without using the vert feature of OpenType.  Browsers exhibit different behaviors depending on the combination of a browser and font.
 
@@ -22,7 +22,7 @@ Proposal: We propose to modify the classification of this character from U to R.
 
 Current status in UAX#50: This character is classified as U.
 
-Current status in the Adobe Japan1 character collection: cmapped to 12176, which is converted to  12178 (rotated glyph) by 'vert'.  
+Current status in the Adobe Japan1 character collection: cmapped to 12176, which is substituted to 12178 (rotated glyph) by 'vert'.  
 
 Vertical-writing behaviors of current applications:  InDesign rotates this character.　Browsers exhibit different behaviors depending on the combination of a browser and font, but the character orientation appears to be always identical to that of U+2016
 
@@ -33,7 +33,7 @@ Proposal: We propose to modify the classification of this character from U to R 
 
 Current status in UAX#50: This character is classified as Tr.
 
-Current status in the Adobe Japan1 character collection: cmapped to 640, which is not converted by 'vert' 
+Current status in the Adobe Japan1 character collection: cmapped to 640, which is not touched by 'vert' 
 
 Vertical-writing behaviors of current applications: InDesign uses the upright glyph.  Most browsers also provide the upright glyph with the exception of Firefox, which rotates this character no matter which font is used.
 
@@ -43,7 +43,7 @@ Proposal: We propose to modify the classification of this character from Tr to T
 
 Current status in UAX#50: This character is classified as Tr.
 
-Current status in the Adobe Japan1 character collection: cmapped to 12218, which is not converted by 'vert' 
+Current status in the Adobe Japan1 character collection: cmapped to 12218, which is not touched by 'vert' 
 
 Vertical-writing behaviors of current applications: InDesign provides the upright glyph. Most browsers provide the rotated glyph with the exception of Chrome, which provides the upright glyph no matter which font is used.
 
