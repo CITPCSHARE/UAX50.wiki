@@ -1,4 +1,4 @@
-UAX 50 plays a key role in the interoperability of vertically written documents (most notably EPUB novels).  CITPC is grateful to the Unicode Consortium for the timely development of UAX 50 and its ongoing maintenance.
+UAX 50 was designed as a cornerstone of vertical writing for the Web and EPUB.  CITPC is grateful to the Unicode Consortium for the timely development of UAX 50 and its ongoing maintenance.
 
 However, there are some inconsistencies between UAX 50 and the Adobe Japan1 character collection (as defined in a GitHub repository, available at [https://github.com/adobe-type-tools/Adobe-Japan1](https://github.com/adobe-type-tools/Adobe-Japan1)).  Since many important fonts in Japan are based on the Adobe Japan1 character collection, impacts of these inconsistencies should not be underestimated.
 
