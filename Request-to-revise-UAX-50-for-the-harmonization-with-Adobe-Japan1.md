@@ -6,7 +6,6 @@
 * KOBAYASHI Tatsuo (independent)
 * Atsushi Shimono (W3C)
 * Shinyu MURAKAMI (Vivliostyle)
-* Koji Ishii (Google)
 * MURATA Makoto (Keio University)
 ***
 [CITPC(Council for the Promotion of Character Information Technology)](http://citpc.jp) is a general incorporated association in Japan.  CITPC aims to enhance the interoperability of character information processing in Japan.  Most of the font vendors in Japan are members of CITPC.  
