@@ -1,6 +1,5 @@
 ### Contributors:
 * Yasuo Kida (independent)
-* MURATA Makoto (Keio University)
 * Taro Yamamoto (Adobe)
 * Nat McCully (Adobe)
 * Kobayashi Toshi (independent)
@@ -8,10 +7,8 @@
 * Atsushi Shimono (W3C)
 * Shinyu MURAKAMI (Vivliostyle)
 * Koji Ishii (Google)
-
+* MURATA Makoto (Keio University)
 ***
-
-
 [CITPC(Council for the Promotion of Character Information Technology)](http://citpc.jp) is a general incorporated association in Japan.  CITPC aims to enhance the interoperability of character information processing in Japan.  Most of the font vendors in Japan are members of CITPC.  
 
 UAX 50 was designed as a cornerstone of vertical writing for the Web and EPUB.  CITPC is grateful to the Unicode Consortium for the timely development of UAX 50 and its ongoing maintenance.   
