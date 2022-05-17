@@ -1,4 +1,4 @@
-We appreciate UTC for studying our proposal to revise UAX 50 so that existing AJ1 fonts become conformant to UAX 50.  Here we respond to comments raised in the UTC meeting and provide testimonials from Japanese font vendors.
+We appreciate UTC for studying our proposal to revise UAX 50.  Our proposal is intended to make existing AJ1 fonts conformant to UAX 50.  Here we respond to comments raised in the UTC meeting and provide testimonials from Japanese font vendors.
 
 1) UAX50 is not a rule that must be followed, but only a guideline.
 
